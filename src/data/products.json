@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p-1001",
+    "name": "Wireless Headphones",
+    "price": 3599,
+    "category": "Audio",
+    "rating": 4.4,
+    "stock": 42,
+    "image": "/images/headphones.jpg",
+    "description": "Bluetooth 5.3, ANC, 30h battery"
+  },
+  {
+    "id": "p-1002",
+    "name": "Gaming Mouse",
+    "price": 1999,
+    "category": "Accessories",
+    "rating": 4.6,
+    "stock": 81,
+    "image": "/images/mouse.jpg",
+    "description": "12k DPI, RGB, 6 buttons"
+  },
+  {
+    "id": "p-1003",
+    "name": "4K Monitor",
+    "price": 18999,
+    "category": "Displays",
+    "rating": 4.5,
+    "stock": 25,
+    "image": "/images/monitor.jpg",
+    "description": "27\" IPS, 144Hz"
+  }
+]
